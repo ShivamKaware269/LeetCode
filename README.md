@@ -9,3 +9,15 @@ Here's my repository of solved **LeetCode** problems! This space is a collection
 
 
 *Feel free to explore the solutions or reach out if you have a cleaner approach!*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/ShivamKaware269/LeetCode/tree/master/1920-build-array-from-permutation) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/ShivamKaware269/LeetCode/tree/master/1920-build-array-from-permutation) |
+<!---LeetCode Topics End-->
