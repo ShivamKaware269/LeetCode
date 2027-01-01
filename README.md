@@ -16,8 +16,10 @@ Here's my repository of solved **LeetCode** problems! This space is a collection
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/ShivamKaware269/LeetCode/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/ShivamKaware269/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/ShivamKaware269/LeetCode/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/ShivamKaware269/LeetCode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
