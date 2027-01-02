@@ -22,4 +22,12 @@ Here's my repository of solved **LeetCode** problems! This space is a collection
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/ShivamKaware269/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/ShivamKaware269/LeetCode/tree/master/1929-concatenation-of-array) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/ShivamKaware269/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/ShivamKaware269/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
